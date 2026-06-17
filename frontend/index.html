@@ -1,0 +1,145 @@
+<!DOCTYPE html>  
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoubtSpot AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- 🔥 Scroll + Card Styling -->
+    <style>
+        /* 🔥 Doubts scroll */
+        .doubt-container {
+            max-height: 320px;
+            overflow-y: auto;
+            padding-right: 6px;
+        }
+
+        .doubt-card {
+            background: #f5e9d6;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+        }
+
+        /* 🔥 Lecture scroll (NEW) */
+        .lecture-box {
+            overflow-y: auto;
+            resize: none;
+        }
+
+        /* 🔥 Optional scrollbar styling */
+        .doubt-container::-webkit-scrollbar,
+        .lecture-box::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .doubt-container::-webkit-scrollbar-thumb,
+        .lecture-box::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 10px;
+        }
+
+        /* 🔥 Optional: Level styling */
+        .doubt-section-group h4 {
+            margin: 10px 0 5px;
+            color: #333;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- 🔷 NAVBAR -->
+    <header class="navbar">
+        <div class="nav-left">
+            <div class="logo">D</div>
+            <h1 class="app-title">Doubt Spot AI</h1>
+        </div>
+
+       
+    </header>
+
+
+    <!-- 🔷 MAIN CONTAINER -->
+    <main class="main-container">
+
+        <!-- LEFT: LECTURE INPUT -->
+        <section class="lecture-section">
+
+            <h2 class="section-title">🎤 Live Lecture Input</h2>
+
+            <!-- 🔥 SCROLL ENABLED -->
+            <textarea 
+                id="lectureInput" 
+                class="lecture-box"
+                placeholder="🎧 Speak... your lecture will appear here live..."
+                style="height:200px;">
+            </textarea>
+
+            <div class="status">
+                <span class="status-indicator" id="statusIndicator"></span>
+                <span id="statusText">Idle</span>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn" class="btn start-btn">
+                    🎤 Start Lecture
+                </button>
+
+                <button id="stopBtn" class="btn stop-btn">
+                    ⏹ Stop Lecture
+                </button>
+
+                <button onclick="resetSession()" style="margin-left:10px;">
+                 🔄 Reset
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT: DOUBTS DISPLAY -->
+        <section class="doubt-section">
+
+            <div class="doubt-header">
+                <h2 class="section-title">Possible Student Doubts</h2>
+                <div class="dots">•••</div>
+            </div>
+
+            <!-- 🔥 SCROLL ENABLED -->
+            <div id="doubtContainer" class="doubt-container">
+                <p style="opacity:0.6;">Start lecture to generate doubts...</p>
+            </div>
+
+            <div class="doubt-footer">
+                <button class="nav-btn">◀</button>
+                <button class="nav-btn">▶</button>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- 🔥 LIVE ANALYSIS -->
+    
+
+
+    <!-- 🔥 LIVE SUGGESTIONS -->
+
+
+
+    <!-- 🔷 ANALYSIS BUTTON -->
+    <div class="analysis-section">
+        <button id="analysisBtn" class="analysis-btn">
+            View Detailed Analysis →
+        </button>
+    </div>
+
+
+    <!-- JS -->
+    <script src="js/app.js"></script>
+</body>
+</html>

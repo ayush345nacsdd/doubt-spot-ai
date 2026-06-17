@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoubtSpot AI - Dashboard</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<!-- 🔷 NAVBAR -->
+<header class="navbar">
+    <div class="nav-left">
+        <div class="logo" id="homeLogo" style="cursor:pointer;">D</div>
+        <h1 class="app-title">DoubtSpot AI</h1>
+    </div>
+
+    <div class="nav-right">
+        <button id="homeBtn" class="nav-btn">🏠 Home</button>
+    </div>
+</header>
+
+<!-- 🔷 TABS -->
+<div class="tabs">
+    <button class="tab active" data-tab="doubtsTab">🔍 Doubts</button>
+    <button class="tab " data-tab="analysisTab">📊 Analysis</button>
+    <button class="tab" data-tab="suggestionsTab">💡 Suggestions</button>
+</div>
+
+<!-- 🔷 MAIN CONTENT -->
+<main class="dashboard-container">
+
+    <!-- ================= ANALYSIS TAB ================= -->
+    <section id="analysisTab" class="tab-content ">
+
+    <h2>Lecture Analysis Overview</h2>
+    <p>AI-based analysis of teaching clarity and depth</p>
+
+    <div class="analysis-cards">
+
+        <!-- Confusion Card -->
+        <div class="card">
+           <h3>⚠ Confusion Level</h3>
+           <p class="big-number" id="confusionPercent">0%</p>
+
+            <!-- 🔥 Chart Container (replaces meter) -->
+            <div class="chart-container">
+             <div id="confusionChart"></div>
+            </div>
+
+            <p>Status: <span id="confusionStatus">--</span></p>
+            <p class="hint">Based on ANN prediction</p>
+        </div>
+
+        <!-- Depth Card -->
+        <div class="card">
+            <h3>📘 Lecture Depth Level: <span id="depthPercent">0%</span></h3>
+
+            <!-- 🔥 Chart Container (replaces meter) -->
+           <div class="chart-container">
+           <div id="depthChart"></div>
+           </div>
+
+            <p>Depth: <span id="depthStatus">--</span></p>
+            <p class="hint">Calculated from clarity vs complexity</p>
+        </div>
+
+    </div>
+
+    
+
+</section>
+
+
+    <!-- ================= DOUBTS TAB ================= -->
+    <section id="doubtsTab" class="tab-content active">
+
+        <h2>Possible Student Doubts</h2>
+        <p>AI-generated questions for different learning levels</p>
+
+        <div class="doubt-levels">
+
+            <!-- Beginner -->
+            <div class="level-card beginner">
+                <h3>🌱 Beginner Students</h3>
+                <div class="questions" id="beginnerDoubts">
+                    <p>Waiting for lecture...</p>
+                </div>
+            </div>
+
+            <!-- Intermediate -->
+            <div class="level-card intermediate">
+                <h3>🎯 Intermediate Students</h3>
+                <div class="questions" id="intermediateDoubts">
+                    <p>Waiting for lecture...</p>
+                </div>
+            </div>
+
+            <!-- Advanced -->
+            <div class="level-card advanced">
+                <h3>🚀 Advanced Students</h3>
+                <div class="questions" id="advancedDoubts">
+                    <p>Waiting for lecture...</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SUGGESTIONS TAB ================= -->
+    <section id="suggestionsTab" class="tab-content">
+
+        <h2>Teaching Insights & Suggestions</h2>
+
+        <div class="suggestion-grid">
+
+            
+
+            <!-- Missing Concepts -->
+            <div class="card">
+                <h3>🔍 Missing Concepts</h3>
+                <ul id="missingConcepts">
+                    <li>Waiting for AI analysis...</li>
+                </ul>
+            </div>
+
+            <!-- Skipped Concepts -->
+            <div class="card">
+                <h3>⏭ Skipped Concepts</h3>
+                <ul id="skippedConcepts">
+                    <li>Waiting for AI analysis...</li>
+                </ul>
+            </div>
+
+            <!-- Suggestions -->
+            <div class="card">
+                <h3>💡 Teaching Suggestions</h3>
+                <ul id="teachingSuggestions">
+                    <li>Waiting for AI suggestions...</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="./js/dashboard.js"></script>
+
+</body>
+</html>
