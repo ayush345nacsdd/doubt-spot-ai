@@ -1,16 +1,16 @@
-# 🧠 DoubtSpot AI
+#  DoubtSpot AI
 
-## 📌 Project Overview
+##  Project Overview
 DoubtSpot AI is a real-time classroom assistant that detects confusion in lectures and generates possible student doubts for different levels (Beginner, Intermediate, Advanced).
 
 ---
 
-## 🎯 Features
-- 🎤 Speech-to-text lecture input (Whisper)
-- 🧠 ANN-based confusion detection
-- ❓ Multi-level doubt generation
-- 📊 Dashboard with confusion & depth analysis
-- 💡 Teaching suggestions
+##  Features
+-  Speech-to-text lecture input (Whisper)
+- ANN-based confusion detection
+- Multi-level doubt generation
+- Dashboard with confusion & depth analysis
+- Teaching suggestions
 
 ---
 
